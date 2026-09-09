@@ -4,7 +4,7 @@
 
 # 1. Creating a Set
 
-numbers = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
+numbers = {1, 2, 3, 4, 5}
 print("Set:", numbers)
 
 # 2. Sets Do Not Allow Duplicate Values
@@ -102,8 +102,8 @@ for fruit in fruits:
 # Union combines the items from two sets.
 # Duplicate items are included only once.
 
-set1 = {1, 2, 3}
-set2 = {3, 4, 5}
+set1 = {1, 2, 3,4}
+set2 = {3, 4, 5, 7}
 
 result = set1.union(set2)
 print("Union:", result)
