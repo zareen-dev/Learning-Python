@@ -50,8 +50,8 @@ print(f'{a} // {b} = {a // b}')
 print(f'{a} ** {b} = {a ** b}')
 
 #string reversing
-text = "Hello, World!"
-print(text[::-1]) # Output: !dlroW ,olleH
+text = "Hello, guys!"
+print(text[::-1]) # Output: !syug ,olleH
 
 # string methods
 text = "my name is zayn ul arifeen"
